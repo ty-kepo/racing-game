@@ -1,0 +1,4 @@
+out/
+transcripts.tar.gz
+transcripts-*.tar.gz
+*.log
